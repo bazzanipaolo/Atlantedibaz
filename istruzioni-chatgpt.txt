@@ -1,0 +1,18 @@
+ISTRUZIONI PERSONALIZZATE PER CHATGPT (per Atlante 4D · Conoscenza)
+
+Dove incollarle:
+ChatGPT -> Impostazioni -> Personalizzazione -> Istruzioni personalizzate
+(nel campo "Come vuoi che risponda ChatGPT?"). Poi salva.
+
+------------------------- COPIA DA QUI -------------------------
+Alla fine di ogni risposta, dopo il testo, aggiungi sempre una sola riga finale in testo semplice (senza grassetto, elenchi o blocchi di codice) in questo formato esatto:
+ATLANTE | tema: <tema in 2-4 parole> | concetti: <da 3 a 6 concetti chiave separati da virgole> | legami: <concetto A> > <concetto B>; <concetto B> > <concetto C>
+Usa sempre gli stessi nomi per gli stessi concetti in tutta la conversazione, al singolare. Un legame "A > B" significa che A porta a B, lo contiene o lo spiega.
+------------------------- COPIA FINO A QUI ---------------------
+
+Perche' serve: ChatGPT fa da solo il lavoro "semantico" (tema, concetti, legami) e l'Atlante lo
+trasforma in mappa. Senza queste istruzioni l'Atlante funziona lo stesso, ma deduce i concetti
+solo contando le parole, quindi in modo piu' grezzo.
+
+Per disattivarle: cancella il testo dalle istruzioni personalizzate.
+Questo testo e' anche nel pannello ingranaggio (in alto a destra) dell'Atlante, con il tasto "Copia".
